@@ -73,8 +73,8 @@ The codebase is private. A public case study with the architecture, the security
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,nextjs,react,postgres,prisma,tailwind,java,spring,vercel,cloudflare,git,githubactions&perline=13&theme=dark"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,ts,nextjs,react,postgres,prisma,tailwind,java,spring,vercel,cloudflare,git,githubactions&perline=13&theme=light"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cnextjs%2Creact%2Cpostgres%2Cprisma%2Ctailwind%2Cjava%2Cspring%2Cvercel%2Ccloudflare%2Cgit%2Cgithubactions&perline=13&theme=dark"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cnextjs%2Creact%2Cpostgres%2Cprisma%2Ctailwind%2Cjava%2Cspring%2Cvercel%2Ccloudflare%2Cgit%2Cgithubactions&perline=13&theme=light"/>
     <img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,postgres,prisma,tailwind,java,spring,vercel,cloudflare,git,githubactions&perline=13&theme=dark" alt="Python, TypeScript, Next.js, React, PostgreSQL, Prisma, Tailwind, Java, Spring, Vercel, Cloudflare, Git, GitHub Actions"/>
   </picture>
 </p>
