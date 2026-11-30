@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gvalim17"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=7C8CFF&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLMs+and+AI+agents;I+built+Convida+by+orchestrating+coding+agents;1%2C400%2B+automated+tests+running+in+CI;Rio+de+Janeiro%2C+Brazil+%C2%B7+UTC-3" alt="Typing intro"/></a>
+  <a href="https://github.com/Gvalim17"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=7C8CFF&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLMs+and+AI+agents;I+built+Convida+by+orchestrating+coding+agents;Pentest+attacks+running+in+CI+on+every+change;Rio+de+Janeiro%2C+Brazil+%C2%B7+UTC-3" alt="Typing intro"/></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,8 @@ Sou engenheiro de IA no Rio de Janeiro e construo software com modelos de lingua
 
 ### What I'm working on
 
-- **Convida**, a digital invitation platform I built and launched alone in November 2026, with passwordless login, 2FA for admins, Pix and card payments with signed webhooks, LGPD compliance, and more than 1,400 automated tests (unit, integration and Playwright end-to-end) running in CI, including real attack tests from a pentest.
+- **Convida**, a digital invitation platform I built and launched alone in November 2026, with passwordless login, 2FA for admins, Pix and card payments with signed webhooks, LGPD compliance, and tests for every layer (unit, integration and Playwright end-to-end) running in CI, including real attack tests from a pentest.
+- **An agent that helps me design the invitation templates**, built on a skill I wrote by hand and with my own art direction. The catalog has more than 140 templates, and each one only goes live after an automated checker approves it.
 - **Studying** RAG, LangGraph, LLM evaluation and the AWS Certified AI Practitioner exam.
 
 ### Featured project
