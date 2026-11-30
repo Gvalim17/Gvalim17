@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Gvalim17"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=7C8CFF&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLMs+and+AI+agents;I+built+Convida+by+orchestrating+coding+agents;1%2C400%2B+automated+tests+running+in+CI;Rio+de+Janeiro%2C+Brazil+%C2%B7+UTC-3" alt="Typing intro"/></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/guilhermevalimdev/"><img src="https://img.shields.io/badge/LinkedIn-guilhermevalimdev-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:gvalim.araujo@gmail.com"><img src="https://img.shields.io/badge/Email-gvalim.araujo%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://convidaponto.com.br"><img src="https://img.shields.io/badge/Live%20product-convidaponto.com.br-4f8cff" alt="Convida"/></a>
@@ -36,12 +40,24 @@ Sou engenheiro de IA no Rio de Janeiro e construo software com modelos de lingua
 
 ### Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=anthropic&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,postgres,prisma,tailwind,java,spring,vercel,cloudflare,git,githubactions&perline=13" alt="Python, TypeScript, Next.js, React, PostgreSQL, Prisma, Tailwind, Java, Spring, Vercel, Cloudflare, Git, GitHub Actions"/>
+</p>
 
-<sub>The "Recently active" section updates itself every day through a GitHub Action.</sub>
+### Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Gvalim17&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gvalim17&theme=tokyo-night&hide_border=true&radius=10" alt="Contribution graph" width="100%"/>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gvalim17/Gvalim17/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gvalim17/Gvalim17/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Gvalim17/Gvalim17/output/github-contribution-grid-snake-dark.svg"/>
+</picture>
+
+<sub>"Recently active" and the contribution snake update themselves every day through GitHub Actions.</sub>
