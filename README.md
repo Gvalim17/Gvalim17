@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="./banner.svg" alt="Guilherme Valim, AI Engineer" width="100%"/>
+  <img src="./banner.png" alt="Guilherme Valim, AI Engineer" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gvalim17"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=7C8CFF&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLMs+and+AI+agents;I+built+Convida+by+orchestrating+coding+agents;Pentest+attacks+running+in+CI+on+every+change;Rio+de+Janeiro%2C+Brazil+%C2%B7+UTC-3" alt="Typing intro"/></a>
+  <a href="https://github.com/Gvalim17"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=C9502A&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLMs+and+AI+agents;I+built+Convida+by+orchestrating+coding+agents;Pentest+attacks+running+in+CI+on+every+change;Rio+de+Janeiro%2C+Brazil+%C2%B7+UTC-3" alt="Typing intro"/></a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/guilhermevalimdev/"><img src="https://img.shields.io/badge/LinkedIn-guilhermevalimdev-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:gvalim.araujo@gmail.com"><img src="https://img.shields.io/badge/Email-gvalim.araujo%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://convidaponto.com.br"><img src="https://img.shields.io/badge/Live%20product-convidaponto.com.br-4f8cff" alt="Convida"/></a>
+  <a href="https://convidaponto.com.br"><img src="https://img.shields.io/badge/Live%20product-convidaponto.com.br-C9502A" alt="Convida"/></a>
   <img src="https://img.shields.io/badge/Open%20to-remote%20AI%20Engineer%20roles-2ea043" alt="Open to remote AI Engineer roles"/>
 </p>
 
