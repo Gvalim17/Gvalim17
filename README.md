@@ -19,7 +19,7 @@ Sou engenheiro de IA no Rio de Janeiro e construo software com modelos de lingua
 
 ### What I'm working on
 
-- **Convida**, a digital invitation platform I built and launched alone in November 2026, with passwordless login, 2FA for admins, Pix and card payments with signed webhooks, LGPD compliance and more than 300 test files.
+- **Convida**, a digital invitation platform I built and launched alone in November 2026, with passwordless login, 2FA for admins, Pix and card payments with signed webhooks, LGPD compliance, and more than 1,400 automated tests (unit, integration and Playwright end-to-end) running in CI, including real attack tests from a pentest.
 - **Studying** RAG, LangGraph, LLM evaluation and the AWS Certified AI Practitioner exam.
 
 ### Featured project
@@ -45,14 +45,6 @@ Sou engenheiro de IA no Rio de Janeiro e construo software com modelos de lingua
 </p>
 
 ### Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Gvalim17&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gvalim17&theme=tokyo-night&hide_border=true&radius=10" alt="Contribution graph" width="100%"/>
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gvalim17/Gvalim17/output/github-contribution-grid-snake-dark.svg"/>
