@@ -62,7 +62,11 @@ The codebase is private. A public case study with the architecture, the security
 </picture>
 
 <!-- recent:start -->
-- Nothing public this week. Most of my work is in private repositories.
+- [prototipoCalendarioAuto](https://github.com/Gvalim17/prototipoCalendarioAuto) · 2026-08-05
+- [prova-tecnica-nasajon-ibge-supabase](https://github.com/Gvalim17/prova-tecnica-nasajon-ibge-supabase) · 2025-12-11
+- [GuilhermeCiclo2Microservice](https://github.com/Gvalim17/GuilhermeCiclo2Microservice) · 2024-12-04
+- [GuilhermeCiclo2Gateway](https://github.com/Gvalim17/GuilhermeCiclo2Gateway) · 2024-12-04
+- [Java-ProvaTestesSelenium](https://github.com/Gvalim17/Java-ProvaTestesSelenium) · 2024-06-28 · Prova de testes de software
 <!-- recent:end -->
 
 <picture>
